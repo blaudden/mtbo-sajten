@@ -812,7 +812,14 @@
           "last_updated_at": "2026-11-11T05:24:29.157485+00:00"
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "type": "EmbargoMap",
+          "title": "EMTBOC 2028 Embargoed Areas",
+          "url": "https://www.google.it/maps/d/edit?mid=1o8kdj8FWGHX6DUX-ewqbGU3Sgq18Bg8&usp=sharing",
+          "published_time": null
+        }
+      ],
       "information": null,
       "region": null,
       "punching_system": null,
@@ -868,7 +875,14 @@
           "last_updated_at": "2026-11-11T05:24:29.157476+00:00"
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "type": "EmbargoMap",
+          "title": "EMTBOC 2028 Embargoed Areas",
+          "url": "https://www.google.it/maps/d/edit?mid=1o8kdj8FWGHX6DUX-ewqbGU3Sgq18Bg8&usp=sharing",
+          "published_time": null
+        }
+      ],
       "information": null,
       "region": null,
       "punching_system": null,

@@ -211,7 +211,8 @@
       "status": "Sanctioned",
       "original_status": "Active",
       "types": [
-        "Junior World Championships"
+        "Junior World Championships",
+        "World Ranking Event"
       ],
       "tags": [],
       "form": null,
@@ -222,6 +223,10 @@
         }
       ],
       "officials": [
+        {
+          "role": "Contact email",
+          "name": "enc:BBoEAG0eFxAOXRIRGARMA1s="
+        },
         {
           "role": "Event directors",
           "name": "Gunars Ikaunieks"
@@ -274,9 +279,9 @@
       "races": [
         {
           "race_number": 1,
-          "name": "Junior World MTB Orienteering Championships 2027",
-          "datetimez": "2027-06-10T00:00:00+03:00",
-          "discipline": "Other",
+          "name": "Sprint",
+          "datetimez": "2027-06-11T11:00:00+03:00",
+          "discipline": "Sprint",
           "night_or_day": null,
           "position": {
             "lat": 56.8485623018012,
@@ -289,10 +294,70 @@
           "start_counts": null,
           "result_counts": null,
           "fingerprints": []
+        },
+        {
+          "race_number": 2,
+          "name": "Mass start",
+          "datetimez": "2027-06-12T11:00:00+03:00",
+          "discipline": "Mass start",
+          "night_or_day": null,
+          "position": null,
+          "areas": [],
+          "urls": [],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
+        },
+        {
+          "race_number": 3,
+          "name": "Relay",
+          "datetimez": "2027-06-13T11:00:00+03:00",
+          "discipline": "Relay",
+          "night_or_day": null,
+          "position": null,
+          "areas": [],
+          "urls": [],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
+        },
+        {
+          "race_number": 4,
+          "name": "Middle",
+          "datetimez": "2027-06-15T11:00:00+03:00",
+          "discipline": "Middle",
+          "night_or_day": null,
+          "position": null,
+          "areas": [],
+          "urls": [],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
+        },
+        {
+          "race_number": 5,
+          "name": "Long",
+          "datetimez": "2027-06-16T11:00:00+03:00",
+          "discipline": "Long",
+          "night_or_day": null,
+          "position": null,
+          "areas": [],
+          "urls": [],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
         }
       ],
       "entry_deadlines": [],
-      "is_date_preliminary": true
+      "is_date_preliminary": false
     },
     {
       "id": "IOF_8961",
@@ -1436,6 +1501,18 @@
           "title": "Entry",
           "url": "https://eventor.orientering.se/Events/Show/60823",
           "published_time": null
+        },
+        {
+          "type": "Bulletin",
+          "title": "Bulletin 1",
+          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/9251/fd39feb6-a75a-4b76-af60-7eb72940e0b9/Bulletin 1.Pdf",
+          "published_time": "2026-12-01"
+        },
+        {
+          "type": "Other",
+          "title": "Old map",
+          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/9251/04dd6dc0-4882-48e5-a2cf-49e6846c2b49/Old map.Pdf",
+          "published_time": "2026-12-01"
         }
       ],
       "information": null,
@@ -1522,6 +1599,18 @@
           "title": "Entry",
           "url": "https://eventor.orientering.se/Events/Show/60824",
           "published_time": null
+        },
+        {
+          "type": "Other",
+          "title": "Old map",
+          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/9252/30848aa1-fb10-40bf-aec2-22b393c24992/Old map.Pdf",
+          "published_time": "2026-12-01"
+        },
+        {
+          "type": "Bulletin",
+          "title": "Bulletin 1",
+          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/9252/e23bcfd5-59ad-4b3f-a2e8-c4823f486d9d/Bulletin 1.Pdf",
+          "published_time": "2026-12-01"
         }
       ],
       "information": null,
@@ -3402,8 +3491,8 @@
         {
           "type": "Bulletin",
           "title": "Bulletin 1",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60818/922345c5-050e-4f71-bf7e-37e8ba08e9b6/Bulletin 1.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60818/fe830902-1973-4803-bbb5-43d7e755b199/Bulletin 1.Pdf",
+          "published_time": "2026-11-30"
         }
       ],
       "information": "Den här tävlingen är en del av Nordisk MTBO-camp 2027.\nIngår i World Master Series.\nThis event is included in Nordisk MTBO-Camp 2027.\nThis event is included in World Master Series.",
@@ -3460,7 +3549,20 @@
               ]
             }
           ],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=60818",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-02T20:48:16.440337+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=60818&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-02T20:48:16.440337+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -3547,8 +3649,8 @@
         {
           "type": "Bulletin",
           "title": "Bulletin 1",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60819/63a548b9-7ae7-442e-8e6b-d6124aa7f329/Bulletin 1.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60819/f73fc0d0-9836-4135-8991-2513b600a228/Bulletin 1.Pdf",
+          "published_time": "2026-11-30"
         }
       ],
       "information": "Den här tävlingen ingår i Nordisk MTBO-Camp 2027.\nThis event is included in Nordisk MTBO-Camp 2027.",
@@ -3597,7 +3699,20 @@
               ]
             }
           ],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=60819",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-02T20:48:16.440163+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=60819&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-02T20:48:16.440163+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -3674,8 +3789,8 @@
         {
           "type": "Bulletin",
           "title": "Bulletin 1",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60820/e74421a5-df70-4af0-84fa-7df8700e6fd0/Bulletin 1.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60820/d7adad42-3cd5-438b-ba9e-e50e9e8a19b0/Bulletin 1.Pdf",
+          "published_time": "2026-11-30"
         }
       ],
       "information": "Denna tävling ingår i Nordisk MTBO-Camp 2027.",
@@ -3720,7 +3835,20 @@
               ]
             }
           ],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=60820",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-02T20:48:16.440234+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=60820&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-02T20:48:16.440234+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -3739,7 +3867,7 @@
       "status": "Sanctioned",
       "original_status": "Active",
       "types": [
-        "National"
+        "International"
       ],
       "tags": [],
       "form": "Individual",
@@ -3846,8 +3974,8 @@
         {
           "type": "Bulletin",
           "title": "Bulletin 1",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60823/01f10769-078a-4e73-bcf2-740940ad2b65/Bulletin 1.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60823/7ea02f08-437f-48fa-8fa8-62d9def70b70/Bulletin 1.Pdf",
+          "published_time": "2026-11-30"
         },
         {
           "type": "Other",
@@ -3856,7 +3984,7 @@
           "published_time": "2026-11-23"
         }
       ],
-      "information": "Denna tävlingen ingår i Nordisk MTBO-camp 2027",
+      "information": "Denna tävlingen ingår i Nordisk MTBO-camp 2027.\nDenna tävling ingår i World Masters Series 2027.\nDenna tävlingen ingår i Svenska Veteran Cupen 2027.\nThis event is included in Nordisk MTBO-camp 2027\nThis event is included in World Master Series (WMS) 2027\nThis event is included in the Swedish Veteran Cup 2027.",
       "region": "Blekinge\nSkåne",
       "punching_system": "Sportident",
       "races": [
@@ -3906,7 +4034,20 @@
               ]
             }
           ],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=60823",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-02T20:48:16.440318+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=60823&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-02T20:48:16.440318+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -3925,7 +4066,7 @@
       "status": "Sanctioned",
       "original_status": "Active",
       "types": [
-        "National"
+        "International"
       ],
       "tags": [],
       "form": "Individual",
@@ -4038,8 +4179,8 @@
         {
           "type": "Bulletin",
           "title": "Bulletin 1",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60824/aa2648ef-9e6c-40fe-b23a-bca807622079/Bulletin 1.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60824/6067d973-9dd6-4eff-9b0f-07b19a18f342/Bulletin 1.Pdf",
+          "published_time": "2026-11-30"
         },
         {
           "type": "Other",
@@ -4102,7 +4243,20 @@
               ]
             }
           ],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=60824",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-02T20:48:16.440269+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=60824&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-02T20:48:16.440269+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -4149,7 +4303,41 @@
           "name": "Patrik Svedberg"
         }
       ],
-      "classes": [],
+      "classes": [
+        "D10",
+        "D12",
+        "D14",
+        "D16",
+        "D17-20",
+        "D21",
+        "D40",
+        "D45",
+        "D50",
+        "D55",
+        "D60",
+        "D65",
+        "D70",
+        "D75",
+        "D80",
+        "H10",
+        "H12",
+        "H14",
+        "H16",
+        "H17-20",
+        "H21",
+        "H40",
+        "H45",
+        "H50",
+        "H55",
+        "H60",
+        "H65",
+        "H70",
+        "H75",
+        "H80",
+        "Öppen kort",
+        "Öppen lång",
+        "Öppen mellan"
+      ],
       "urls": [
         {
           "type": "Path",
@@ -4582,8 +4770,8 @@
         {
           "type": "Bulletin",
           "title": "Bulletin 1",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/61221/7e76dfa1-0cca-42d8-81e0-8cb536ca222c/Bulletin 1.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/61221/a15ef499-4ce9-4496-9e89-6271c6ab6a0d/Bulletin 1.Pdf",
+          "published_time": "2026-11-30"
         }
       ],
       "information": "Denna träning ingår i Nordisk MTBO-Camp 2027.\nThis training is part of Nordisk MTBO-Camp 2027.",
@@ -4601,7 +4789,20 @@
             "lng": 13.7215767656462
           },
           "areas": [],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=61221",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-02T20:48:16.440287+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=61221&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-02T20:48:16.440287+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -4671,11 +4872,11 @@
         {
           "type": "Bulletin",
           "title": "Bulletin 1",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/61222/92276424-98fc-47e4-861b-18b37d94958c/Bulletin 1.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/61222/680c1715-ab13-4c54-8411-9e6df56cdc95/Bulletin 1.Pdf",
+          "published_time": "2026-11-30"
         }
       ],
-      "information": "Denna träning ingår i Nordisk MTBO-Camp 2027",
+      "information": "Denna träning ingår i Nordisk MTBO-Camp 2027.\nThis event is included in Nordisk MTBO-Camp 2027.",
       "region": "Blekinge\nSkåne",
       "punching_system": "other",
       "races": [
@@ -4687,7 +4888,20 @@
           "night_or_day": "day",
           "position": null,
           "areas": [],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=61222",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-02T20:48:16.440368+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=61222&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-02T20:48:16.440368+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
