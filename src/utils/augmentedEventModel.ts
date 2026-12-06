@@ -162,22 +162,27 @@ export function synthesizeCombinedEvent(
   const primaryChild = childEvents[0];
 
   // Collect and sort all races across owned ScraperEvents
-  const combinedRaces: Array<{ race: ScraperRace; eventId: string }> = [];
+  const combinedRaces: Array<{ race: ScraperRace; ev: ScraperEvent }> = [];
   for (const ev of childEvents) {
     for (const race of ev.races) {
-      combinedRaces.push({ race, eventId: ev.id });
+      combinedRaces.push({ race, ev });
     }
   }
 
   combinedRaces.sort((a, b) => new Date(a.race.datetimez).getTime() - new Date(b.race.datetimez).getTime());
 
-  // Number races sequentially across the weekend and ensure notes are attached
-  const numberedRaces: ScraperRace[] = combinedRaces.map(({ race, eventId }, idx) => {
+  // Number races sequentially across the weekend and ensure notes & URLs are attached
+  const numberedRaces: ScraperRace[] = combinedRaces.map(({ race, ev }, idx) => {
     const num = idx + 1;
-    const svNote = race.location_note?.sv ?? lookupRaceNote(aug.content.sv.race_notes, eventId, race.race_number, num);
-    const enNote = race.location_note?.en ?? lookupRaceNote(aug.content.en?.race_notes, eventId, race.race_number, num);
+    const svNote = race.location_note?.sv ?? lookupRaceNote(aug.content.sv.race_notes, ev.id, race.race_number, num);
+    const enNote = race.location_note?.en ?? lookupRaceNote(aug.content.en?.race_notes, ev.id, race.race_number, num);
+    const resolvedRaceUrls = race.urls?.map((u) => ({
+      ...u,
+      url: resolveRelUrl(u.url, ev),
+    }));
     return {
       ...race,
+      ...(resolvedRaceUrls ? { urls: resolvedRaceUrls } : {}),
       race_number: num,
       location_note: svNote || enNote ? { sv: svNote, en: enNote } : race.location_note,
     };
