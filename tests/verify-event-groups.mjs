@@ -4,6 +4,8 @@ import {
   instantiateAugmentedEvent,
   synthesizeCombinedEvent,
   resolveExternalUrl,
+  getSourceUrls,
+  getEventSource,
 } from '../src/utils/augmentedEventModel.ts';
 
 const AUGMENTATIONS_PATH = './src/data/events/augmentations.json';
@@ -193,12 +195,27 @@ function verifyEventGroups() {
       const expectedTotalRaces = rawChildEvents.reduce((sum, e) => sum + e.races.length, 0);
       const synthesized = synthesizeCombinedEvent(augmentedInstance, {
         resolveExtUrl: (ev) => `https://eventor.orientering.se/Events/Show/${ev.id.replace('SWE_', '')}`,
+        resolveRelUrl: (url, ev) => {
+          if (!url || url.startsWith('http') || url.startsWith('file://')) return url;
+          const base = getSourceUrls()[getEventSource(ev)];
+          return base ? `${base}${url.startsWith('/') ? url : `/${url}`}` : url;
+        },
       });
       if (!synthesized || synthesized.races.length !== expectedTotalRaces) {
         console.error(
           `❌ [FAIL] Synthesized view for "${aug.slug}" expected ${expectedTotalRaces} total races, got ${synthesized?.races.length}.`
         );
         failed = true;
+      }
+      for (const r of synthesized?.races || []) {
+        for (const u of r.urls || []) {
+          if (u.url.startsWith('/')) {
+            console.error(
+              `❌ [FAIL] Synthesized race ${r.race_number} in "${aug.slug}" has unresolved relative URL "${u.url}".`
+            );
+            failed = true;
+          }
+        }
       }
 
       // Verify primary external URL resolves to Eventor, not organizer website
