@@ -19,13 +19,14 @@ interface Props {
 
 const { event } = Astro.props;
 
-// Aggregate and deduplicate URLs from event level and all race levels (excluding Path type)
+// Aggregate and deduplicate URLs from event level and all race levels (excluding Path and EntryList types)
+const shouldSkipUrl = (url: { type: string }) => url.type === 'Path' || url.type === 'EntryList';
 const relatedUrls: Array<{ title: string; url: string; type: string }> = [];
 const seenUrls = new Set<string>();
 
 // Add event-level URLs
 for (const url of event.urls || []) {
-  if (url.type === 'Path') continue;
+  if (shouldSkipUrl(url)) continue;
   const resolvedUrl = resolveRelativeUrl(url.url, event);
   if (!seenUrls.has(resolvedUrl)) {
     seenUrls.add(resolvedUrl);
@@ -49,7 +50,7 @@ for (let i = 0; i < event.races.length; i++) {
   const race = event.races[i];
   const prefix = hasMultipleRaces ? `${term} ${race.race_number || i + 1}: ` : '';
   for (const url of race.urls || []) {
-    if (url.type === 'Path') continue;
+    if (shouldSkipUrl(url)) continue;
     const resolvedUrl = resolveRelativeUrl(url.url, event);
     if (!seenUrls.has(resolvedUrl)) {
       seenUrls.add(resolvedUrl);
