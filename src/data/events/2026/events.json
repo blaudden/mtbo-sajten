@@ -24698,23 +24698,57 @@
           ],
           "urls": [
             {
+              "type": "Livelox",
+              "url": "/Home/RedirectToLivelox?redirectUrl=/Events/Show/209763",
+              "title": "Map, courses and routes in Livelox",
+              "last_updated_at": "2026-12-07T11:11:31.793926+00:00"
+            },
+            {
               "type": "EntryList",
               "url": "/Events/Entries?eventId=61203&groupBy=EventClass",
               "title": "All entries",
               "last_updated_at": "2026-11-11T05:24:29.156773+00:00"
             },
             {
-              "type": "Livelox",
-              "url": "/Home/RedirectToLivelox?redirectUrl=/Events/Show/209763",
-              "title": "Map, courses and routes will be available in Livelox",
-              "last_updated_at": "2026-11-26T10:36:53.900981+00:00"
+              "type": "ResultList",
+              "url": "/Events/ResultList?eventId=61203&groupBy=EventClass",
+              "title": "Result list",
+              "last_updated_at": "2026-12-07T11:11:31.793926+00:00"
+            },
+            {
+              "type": "StartList",
+              "url": "/Events/StartList?eventId=61203&groupBy=EventClass",
+              "title": "Start list",
+              "last_updated_at": "2026-12-07T11:11:31.793926+00:00"
             }
           ],
           "documents": [],
           "entry_counts": null,
-          "start_counts": null,
-          "result_counts": null,
-          "fingerprints": []
+          "start_counts": {
+            "D21": 1,
+            "D50": 3,
+            "H50": 5,
+            "H60": 2
+          },
+          "result_counts": {
+            "D21": 1,
+            "D50": 3,
+            "H50": 5,
+            "H60": 2
+          },
+          "fingerprints": [
+            "22f9421971363552a1f48a36a774744b0b3df8017efa3014f6421304cfe347ac",
+            "3f343b62ffdb4dd7a195c3b1f04d1e34bb56db1cd2e169be31ded9439a1b4470",
+            "43f0cac19eee6b5b2a53a2ee128b0faebbc0e25a1c0bc475c13ae611c6bda006",
+            "51c497a27455330b20159489212657007de0656bb2612040246989a37d166373",
+            "6b4c7e04d153f38489a904e04a46aa3896233719c6b58deebec78f6112c18827",
+            "6cba10c551e07ba0f182dc06bf8c5757b1edf58e8e08a995b0ea03ea21c0e92d",
+            "907a3dc1052e51f471b156f6e358fd871dd3110d85f64bdf554ca4a6ac851ee0",
+            "cb083babb72670e1c7c1ced42c2caf84d027f287dd07cec2cac2479a966ae64b",
+            "cb717c4b0662d97641d6d407e337d75fc1425afbc492b9eb67e27df08bfb0efb",
+            "ce6b8de8ade690d1d9414e7f1c8f84cf2868a76e4c2da1665b3507a09cbce0f2",
+            "e41150db2295ebf72711f942eeb97435b25a081fcd24dd441c79d1721c6631e3"
+          ]
         }
       ],
       "entry_deadlines": [],
