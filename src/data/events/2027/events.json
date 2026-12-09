@@ -33,7 +33,8 @@
       "status": "Sanctioned",
       "original_status": "Active",
       "types": [
-        "World Championships"
+        "World Championships",
+        "World Cup"
       ],
       "tags": [],
       "form": null,
@@ -79,9 +80,9 @@
       "documents": [
         {
           "type": "EmbargoMap",
-          "title": "Embargo areas",
-          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/8559/7dbc6d6d-8ee6-4011-a8e8-d72b01e87c82/Embargo areas.Pdf",
-          "published_time": "2026-10-27"
+          "title": "Embargoed areas - added temporary exception",
+          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/8559/a4bf62ba-d3a9-4851-a7c9-ec37f5c023e0/Embargoed areas - added temporary exception.Pdf",
+          "published_time": "2026-12-06"
         },
         {
           "type": "Bulletin",
@@ -361,7 +362,7 @@
     },
     {
       "id": "IOF_8961",
-      "name": "European MTB Orienteering Championships 2027",
+      "name": "CX80 European MTB Orienteering Championships 2027",
       "start_time": "2027-05-04",
       "end_time": "2027-05-08",
       "status": "Sanctioned",
@@ -689,7 +690,7 @@
     },
     {
       "id": "IOF_8963",
-      "name": "MTB Orienteering World Cup round 3 and U23 World MTB Orienteering Championships 2027",
+      "name": "CX80 MTB Orienteering World Cup round 3 and U23 World MTB Orienteering Championships 2027",
       "start_time": "2027-09-20",
       "end_time": "2027-09-24",
       "status": "Sanctioned",
@@ -1511,8 +1512,8 @@
         {
           "type": "Other",
           "title": "Old map",
-          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/9251/04dd6dc0-4882-48e5-a2cf-49e6846c2b49/Old map.Pdf",
-          "published_time": "2026-12-01"
+          "url": "https://eventor-iof-storage.orientering.se/eventdocuments/9251/ca974303-da12-48a7-a689-41b5803a232a/Old map.Pdf",
+          "published_time": "2026-12-03"
         }
       ],
       "information": null,
@@ -1822,6 +1823,128 @@
           "race_number": 1,
           "name": "Estonian MTBO Championships Sprint",
           "datetimez": "2027-07-11T00:00:00+03:00",
+          "discipline": "Other",
+          "night_or_day": null,
+          "position": null,
+          "areas": [],
+          "urls": [],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
+        }
+      ],
+      "entry_deadlines": [],
+      "is_date_preliminary": false
+    },
+    {
+      "id": "IOF_9320",
+      "name": "Campionato Italiano Long",
+      "start_time": "2027-04-11",
+      "end_time": "2027-04-11",
+      "status": "Sanctioned",
+      "original_status": "Active",
+      "types": [
+        "World Ranking Event"
+      ],
+      "tags": [],
+      "form": null,
+      "organisers": [
+        {
+          "name": "Italy",
+          "country_code": "ITA"
+        }
+      ],
+      "officials": [
+        {
+          "role": "Contact phone number",
+          "name": "347 752 4977"
+        },
+        {
+          "role": "Contact email",
+          "name": "enc:ABUQBkJdEQcGFwwXHxsiAUQBFRMPERMXHxAHQUQH"
+        }
+      ],
+      "classes": [],
+      "urls": [
+        {
+          "type": "Path",
+          "url": "Events/Show/9320",
+          "title": null,
+          "last_updated_at": "2026-12-09T10:27:23.240691+00:00"
+        }
+      ],
+      "documents": [],
+      "information": null,
+      "region": null,
+      "punching_system": null,
+      "races": [
+        {
+          "race_number": 1,
+          "name": "Campionato Italiano Long",
+          "datetimez": "2027-04-11T00:00:00+02:00",
+          "discipline": "Other",
+          "night_or_day": null,
+          "position": null,
+          "areas": [],
+          "urls": [],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
+        }
+      ],
+      "entry_deadlines": [],
+      "is_date_preliminary": false
+    },
+    {
+      "id": "IOF_9321",
+      "name": "Campionato Italiano Middle",
+      "start_time": "2027-04-10",
+      "end_time": "2027-04-10",
+      "status": "Sanctioned",
+      "original_status": "Active",
+      "types": [
+        "World Ranking Event"
+      ],
+      "tags": [],
+      "form": null,
+      "organisers": [
+        {
+          "name": "Italy",
+          "country_code": "ITA"
+        }
+      ],
+      "officials": [
+        {
+          "role": "Contact phone number",
+          "name": "347 752 4977"
+        },
+        {
+          "role": "Contact email",
+          "name": "enc:ABUQBkJdEQcGFwwXHxsiAUQBFRMPERMXHxAHQUQH"
+        }
+      ],
+      "classes": [],
+      "urls": [
+        {
+          "type": "Path",
+          "url": "Events/Show/9321",
+          "title": null,
+          "last_updated_at": "2026-12-09T10:27:23.240591+00:00"
+        }
+      ],
+      "documents": [],
+      "information": null,
+      "region": null,
+      "punching_system": null,
+      "races": [
+        {
+          "race_number": 1,
+          "name": "Campionato Italiano Middle",
+          "datetimez": "2027-04-10T00:00:00+02:00",
           "discipline": "Other",
           "night_or_day": null,
           "position": null,
@@ -3980,8 +4103,8 @@
         {
           "type": "Other",
           "title": "Gammal karta Ryssberget",
-          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60823/fc70e4db-54b5-49ac-9def-59dcb9bb7e3b/Gammal karta Ryssberget.Pdf",
-          "published_time": "2026-11-23"
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60823/3e5ec316-c471-4282-af80-fa8e8d873f09/Gammal karta Ryssberget.Pdf",
+          "published_time": "2026-12-03"
         }
       ],
       "information": "Denna tävlingen ingår i Nordisk MTBO-camp 2027.\nDenna tävling ingår i World Masters Series 2027.\nDenna tävlingen ingår i Svenska Veteran Cupen 2027.\nThis event is included in Nordisk MTBO-camp 2027\nThis event is included in World Master Series (WMS) 2027\nThis event is included in the Swedish Veteran Cup 2027.",
