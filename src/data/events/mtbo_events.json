@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "last_scraped_at": "2026-12-21T08:35:29.112605+00:00",
+  "last_scraped_at": "2026-12-23T05:23:15.801114+00:00",
   "data_root": "data/events",
   "partitions": {
     "2010": {
@@ -25,8 +25,8 @@
     },
     "2027": {
       "path": "data/events/2027/events.json",
-      "count": 40,
-      "last_updated_at": "2026-12-09T10:27:23.240030+00:00"
+      "count": 42,
+      "last_updated_at": "2026-12-23T05:23:15.801114+00:00"
     },
     "2012": {
       "path": "data/events/2012/events.json",
@@ -105,7 +105,7 @@
       "name": "IOF Eventor",
       "url": "https://eventor.orienteering.org",
       "count": 440,
-      "last_updated_at": "2026-12-09T10:27:23.240030+00:00"
+      "last_updated_at": "2026-12-23T05:23:15.801114+00:00"
     },
     "MAN": {
       "country_code": "MAN",
@@ -118,8 +118,8 @@
       "country_code": "SWE",
       "name": "Swedish Eventor",
       "url": "https://eventor.orientering.se",
-      "count": 1266,
-      "last_updated_at": "2026-12-09T10:27:23.240030+00:00"
+      "count": 1268,
+      "last_updated_at": "2026-12-23T05:23:15.801114+00:00"
     },
     "NOR": {
       "country_code": "NOR",

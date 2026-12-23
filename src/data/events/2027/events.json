@@ -691,8 +691,8 @@
     {
       "id": "IOF_8963",
       "name": "CX80 MTB Orienteering World Cup round 3 and U23 World MTB Orienteering Championships 2027",
-      "start_time": "2027-09-20",
-      "end_time": "2027-09-24",
+      "start_time": "2027-09-22",
+      "end_time": "2027-09-25",
       "status": "Sanctioned",
       "original_status": "Active",
       "types": [
@@ -1070,11 +1070,24 @@
           "discipline": "Other",
           "night_or_day": null,
           "position": {
-            "lat": 48.0296765174179,
-            "lng": 2.73551573090611
+            "lat": 48.0095926002761,
+            "lng": 2.7540587867529
           },
           "areas": [],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=9155",
+              "title": "Enter",
+              "last_updated_at": "2026-12-23T05:23:15.801992+00:00"
+            },
+            {
+              "type": "EntryList",
+              "url": "/Events/Entries?eventId=9155&groupBy=EventClass",
+              "title": "All entries",
+              "last_updated_at": "2026-12-23T05:23:15.801992+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -1170,11 +1183,18 @@
           "discipline": "Other",
           "night_or_day": null,
           "position": {
-            "lat": 48.4319224802551,
-            "lng": 2.63648711484851
+            "lat": 48.4084931595258,
+            "lng": 2.63321782318244
           },
           "areas": [],
-          "urls": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=9156",
+              "title": "Enter",
+              "last_updated_at": "2026-12-23T05:23:15.801882+00:00"
+            }
+          ],
           "documents": [],
           "entry_counts": null,
           "start_counts": null,
@@ -4475,7 +4495,14 @@
           "last_updated_at": "2026-10-14T04:12:16.478634+00:00"
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "type": "Invitation",
+          "title": "Inbjudan",
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60899/a4c79e31-8395-4118-8216-e820226675bf/Inbjudan.Pdf",
+          "published_time": "2026-12-21"
+        }
+      ],
       "information": null,
       "region": "Dalarna",
       "punching_system": "Sportident",
@@ -4680,7 +4707,14 @@
           "last_updated_at": "2026-10-14T04:12:16.478604+00:00"
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "type": "Invitation",
+          "title": "Inbjudan",
+          "url": "https://eventor-sweden-storage.orientering.se/eventdocuments/60900/9997d32f-35ae-4c30-b4f1-0679a89af355/Inbjudan.Pdf",
+          "published_time": "2026-12-21"
+        }
+      ],
       "information": "Masstart",
       "region": "Dalarna",
       "punching_system": "Sportident",
@@ -5023,6 +5057,160 @@
               "url": "/Events/Entries?eventId=61222&groupBy=EventClass",
               "title": "All entries",
               "last_updated_at": "2026-12-02T20:48:16.440368+00:00"
+            }
+          ],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
+        }
+      ],
+      "entry_deadlines": [],
+      "is_date_preliminary": false
+    },
+    {
+      "id": "SWE_61682",
+      "name": "Finspång Vinter MTBO Januari",
+      "start_time": "2027-01-24",
+      "end_time": "2027-01-24",
+      "status": "Sanctioned",
+      "original_status": "Active",
+      "types": [
+        "Local"
+      ],
+      "tags": [],
+      "form": "Individual",
+      "organisers": [
+        {
+          "name": "Finspångs SOK",
+          "country_code": "SWE"
+        }
+      ],
+      "officials": [
+        {
+          "role": "Contact person",
+          "name": "Benny Lindgren"
+        },
+        {
+          "role": "Contact phone number",
+          "name": "0730523417"
+        },
+        {
+          "role": "Contact email",
+          "name": "enc:DxEMAVRdDxsPFAIACBpUWW0UDhMIHEsRAhk="
+        }
+      ],
+      "classes": [
+        "120 min",
+        "60 min",
+        "90 min"
+      ],
+      "urls": [
+        {
+          "type": "Path",
+          "url": "Events/Show/61682",
+          "title": null,
+          "last_updated_at": "2026-12-23T05:23:15.801385+00:00"
+        }
+      ],
+      "documents": [],
+      "information": "Distanscykling med karta utan fysiska kontroller.\nKontrollpunkter anpassade till väglag.\nKartor från Go-kartor.\n2-3 banalternativ.\n1-2timmar.\nValfri cykling ensam, i par eller i grupp.\nFart efter kamrat.\nFinspångs SOKs klubbstuga. Torstorps motioncentral.\nStart från 09:15\nDusch och bastu efteråt.\nFrån 11:30 serveras soppa och mackor till självkostnadspris. Anmälan som tilläggstjänst.",
+      "region": "Östergötland",
+      "punching_system": "other",
+      "races": [
+        {
+          "race_number": 1,
+          "name": "Finspång Vinter MTBO Januari",
+          "datetimez": "2027-01-24T09:15:00+01:00",
+          "discipline": "Long",
+          "night_or_day": "day",
+          "position": {
+            "lat": 58.6914632581103,
+            "lng": 15.7287810506269
+          },
+          "areas": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=61682",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-23T05:23:15.801388+00:00"
+            }
+          ],
+          "documents": [],
+          "entry_counts": null,
+          "start_counts": null,
+          "result_counts": null,
+          "fingerprints": []
+        }
+      ],
+      "entry_deadlines": [],
+      "is_date_preliminary": false
+    },
+    {
+      "id": "SWE_61683",
+      "name": "Finspång Vinter MTBO Februari",
+      "start_time": "2027-02-14",
+      "end_time": "2027-02-14",
+      "status": "Sanctioned",
+      "original_status": "Active",
+      "types": [
+        "Local"
+      ],
+      "tags": [],
+      "form": "Individual",
+      "organisers": [
+        {
+          "name": "Finspångs SOK",
+          "country_code": "SWE"
+        }
+      ],
+      "officials": [
+        {
+          "role": "Contact person",
+          "name": "Benny Lindgren"
+        },
+        {
+          "role": "Contact email",
+          "name": "enc:DxEMAVRdDxsPFAIACBpUWW0UDhMIHEsRAhk="
+        }
+      ],
+      "classes": [
+        "120 min",
+        "60 min",
+        "90 min"
+      ],
+      "urls": [
+        {
+          "type": "Path",
+          "url": "Events/Show/61683",
+          "title": null,
+          "last_updated_at": "2026-12-23T05:23:15.801403+00:00"
+        }
+      ],
+      "documents": [],
+      "information": "Distanscykling med karta utan fysiska kontroller.\nKontrollpunkter anpassade till väglag.\nKartor från Go-kartor.\n2-3 banalternativ.\n1-2timmar.\nValfri cykling ensam, i par eller i grupp.\nFart efter kamrat.\nFinspångs SOKs klubbstuga. Torstorps motioncentral.\nStart från 09:15\nDusch och bastu efteråt.\nFrån 11:30 serveras soppa och mackor till självkostnadspris. Anmälan som tilläggstjänst.",
+      "region": "Östergötland",
+      "punching_system": "other",
+      "races": [
+        {
+          "race_number": 1,
+          "name": "Finspång Vinter MTBO Februari",
+          "datetimez": "2027-02-14T09:15:00+01:00",
+          "discipline": "Long",
+          "night_or_day": "day",
+          "position": {
+            "lat": 58.6914246470048,
+            "lng": 15.7287982535792
+          },
+          "areas": [],
+          "urls": [
+            {
+              "type": "EntryList",
+              "url": "/Entry?eventId=61683",
+              "title": "Enter and/or order services",
+              "last_updated_at": "2026-12-23T05:23:15.801405+00:00"
             }
           ],
           "documents": [],
