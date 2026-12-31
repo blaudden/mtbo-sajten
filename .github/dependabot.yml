@@ -44,8 +44,9 @@ updates:
     # (they will still be created even if weekly limit is reached)
     versioning-strategy: "increase"
     ignore:
+      # astro check does not support TypeScript 7; revisit when astro check is replaced
       - dependency-name: "typescript"
-        versions: ["7.0.x"]
+        versions: ["7.x"]
 
   # Monitor GitHub Actions
   - package-ecosystem: "github-actions"
